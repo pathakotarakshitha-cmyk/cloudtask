@@ -2,9 +2,11 @@ import logo from './logo.svg';
 import './App.css';
 
 function App() {
+  console.log(process.env.REACT_APP_KEY_APPNAME);
+  
   return (
     <div className="App">
-      <h1>{process.env.NEXT_PUBLIC_APPNAME}</h1>
+      <h1>{process.env.REACT_APP_KEY_APPNAME}</h1>
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
